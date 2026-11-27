@@ -1,0 +1,62 @@
+# Exclude local paper drafts, templates, reviewer files, and visual media
+*.tex
+*.bib
+*.cls
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+*.pdf
+*.png
+*.jpg
+*.jpeg
+images/
+
+# Exclude original unsanitized local notebook copy
+theftdetectorrepro (1).ipynb
+
+# Datasets & videos (dataset remains private)
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.zip
+*.tar
+*.tar.gz
+*.7z
+data/
+dataset/
+datasets/
+videos/
+
+# Model weights & training outputs
+*.pth
+*.pt
+*.onnx
+*.onnx.data
+*.ckpt
+*.safetensors
+outputs/
+checkpoints/
+
+# Python & Jupyter artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS & editor files
+desktop.ini
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
